@@ -9,13 +9,13 @@ phase=-15
 
 def bigOmegaNaive(n):
   i=2
-  res=0
+  result=0
   while(True):
     if(n==1):
-      return res
+      return result
     if(n%i==0):
       n=n/i
-      res=res+1
+      result=result+1
       continue
     i=i+1
     
